@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(wget -q https://raw.githubusercontent.com/e9t/nsmc/master/ratings_train.txt -O nsmc_train.txt)",
+      "Bash(wget -q https://raw.githubusercontent.com/e9t/nsmc/master/ratings_test.txt -O nsmc_test.txt)",
+      "Bash(pip install:*)",
+      "Bash(pip index:*)",
+      "Bash(wait)"
+    ]
+  }
+}
